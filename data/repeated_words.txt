@@ -1,0 +1,2 @@
+--- Repeated Word Analysis ---
+No words repeated more than twice across the translated headers.
