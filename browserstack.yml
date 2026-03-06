@@ -1,0 +1,26 @@
+userName: taufiqhashmi_I3UDWf
+accessKey: EWM26Tzg7J1Txxgp4zEq
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: Chrome
+    browserVersion: latest
+  - os: Windows
+    osVersion: 10
+    browserName: Firefox
+    browserVersion: latest
+  - os: OS X
+    osVersion: Ventura
+    browserName: Safari
+    browserVersion: latest
+  - deviceName: Samsung Galaxy S23
+    osVersion: 13.0
+    browserName: Chrome
+    realMobile: true
+  - deviceName: iPhone 14
+    osVersion: 16
+    browserName: Safari
+    realMobile: true
+browserstackLocal: false
+buildName: El Pais Scraper Build
+projectName: El Pais Web Scraping Project

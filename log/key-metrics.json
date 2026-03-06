@@ -1,0 +1,47 @@
+[
+    {
+        "duration": 775.259765625,
+        "name": "sdk:sendFunnelTestCompleted",
+        "startTime": 1772808076609.2234,
+        "worker": "436-18144",
+        "status": true,
+        "failure": null,
+        "details": null,
+        "entryType": "measure",
+        "platform": 0,
+        "command": null,
+        "testName": null,
+        "hookType": null,
+        "cli": true
+    },
+    {
+        "duration": 1727.472900390625,
+        "name": "sdk:auto-capture",
+        "startTime": 1772808076610.8235,
+        "worker": "13484-18144",
+        "status": true,
+        "failure": null,
+        "details": null,
+        "entryType": "measure",
+        "platform": 0,
+        "command": null,
+        "testName": null,
+        "hookType": null,
+        "cli": true
+    },
+    {
+        "duration": 1738.168212890625,
+        "name": "sdk:exit-handler",
+        "startTime": 1772808076604.9783,
+        "worker": "24304-18144",
+        "status": true,
+        "failure": null,
+        "details": null,
+        "entryType": "measure",
+        "platform": 0,
+        "command": null,
+        "testName": null,
+        "hookType": null,
+        "cli": true
+    }
+]
